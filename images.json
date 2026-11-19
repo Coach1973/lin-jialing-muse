@@ -1,0 +1,123 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Editorial still-life photograph, wide 16:9: a backstage dressing-room vanity mirror framed by warm glowing round bulbs, on the counter an elegant arrangement of professional makeup brushes, an open eyeshadow palette, a fan of personal color analysis fabric drapes in teal, dusty rose, cream and navy, a tailored cream blazer on a hanger at the side, soft warm light, cream and deep teal palette with blush pink accents, refined, luxurious, calm, shallow depth of field, no people, no text, no letters, no logos",
+    "caption": "後台化妝鏡、燈泡、化妝刷與色彩診斷布，開場背景",
+    "alt": "後台化妝鏡與色彩診斷布"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "重點數字",
+    "type": "概念",
+    "ratio": "3:2",
+    "ref": "無",
+    "prompt": "Editorial still-life photograph, 3:2: a hand-free flat lay of personal color analysis swatch cards and silk fabric drapes fanned out in a gradient of seasonal palettes (spring coral, summer dusty rose, autumn olive, winter teal) on a cream linen table, a small round mirror and a gold-capped lipstick beside them, soft daylight, cream and teal palette with blush accents, refined, no people, no text, no letters, no numbers, no logos",
+    "caption": "四季色彩布與色票平拍",
+    "alt": "四季色彩診斷布與色票"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "學經歷",
+    "type": "概念",
+    "ratio": "3:2",
+    "ref": "無",
+    "prompt": "Cinematic photograph, 3:2: an empty theatre stage seen from the wings, a single warm spotlight falling on a rolling wardrobe rack with stage costumes and tailored suits on hangers, velvet deep-teal curtain, a director's chair and a makeup case in the foreground, warm golden light, elegant and quiet, no people, no text, no letters, no logos",
+    "caption": "舞台側台、聚光燈下的服裝架與化妝箱",
+    "alt": "舞台側台的服裝架與化妝箱"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "專長（大卡＋亮點）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Editorial still-life photograph, 4:3: an image consultant's styling desk, a tailored navy blazer and a cream silk blouse on a wooden hanger against a cream wall, beside it a mood board pinned with fabric swatches and color chips in teal, blush and camel, a tape measure and a silk scarf draped over the desk edge, soft warm window light, refined business elegance, no people, no text, no letters, no logos",
+    "caption": "形象顧問工作桌：西裝、襯衫、色票情緒板",
+    "alt": "西裝外套、襯衫與色票情緒板"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "專長（小卡）",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Editorial still-life photograph, square 1:1: a set of professional makeup brushes standing in a ceramic cup, a cushion compact, a blush palette and a lipstick on a marble vanity, a small vase with a single pink peony, warm soft light, cream, blush and teal palette, elegant and clean, no people, no text, no letters, no logos",
+    "caption": "彩妝造型：化妝刷與彩妝品",
+    "alt": "化妝刷、腮紅與口紅"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "專長（小卡）",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Photograph, square 1:1: an empty professional portrait photo studio, a camera on a tripod facing a seamless cream backdrop, a large softbox and a reflector, a stool and a tailored blazer resting on it, open fashion magazines on a side table, warm light, cream and teal palette, magazine editorial feel, no people, no text, no letters, no logos",
+    "caption": "雜誌風宣傳照：攝影棚",
+    "alt": "空攝影棚與柔光箱"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "專長（小卡）",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Photograph, square 1:1: a bright workshop classroom table prepared for an image styling course, rows of color analysis drape cards, practice makeup kits, notebooks and pens neatly laid at each seat, a whiteboard blurred in the background, morning light, cream and teal palette with blush accents, welcoming, no people, no text, no letters, no logos",
+    "caption": "專業課程：備好色卡與彩妝工具的教室",
+    "alt": "備好色卡與彩妝包的課桌"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/IMG-008.webp",
+    "section": "專長（小卡）",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Editorial still-life photograph, square 1:1: a vintage world map on a desk with a passport, an airline boarding pass without any readable writing, a folded silk scarf, a camera and a small makeup pouch, as if packed for an overseas styling and travel photo shoot, warm light, cream, teal and blush palette, elegant, no people, no readable text, no letters, no logos",
+    "caption": "海內外旅拍：地圖、護照、相機、絲巾",
+    "alt": "世界地圖、相機與絲巾"
+  },
+  {
+    "id": "IMG-009",
+    "file": "images/IMG-009.webp",
+    "section": "生活事蹟",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Photograph, wide 16:9: view from a styling atelier window in Kaohsiung at golden hour, overlooking a harbor waterfront with warehouses and calm water, on the windowsill a rolled measuring tape, a brush roll and a small potted plant, warm glowing light, cream and teal palette, nostalgic and hopeful, no people, no text, no letters, no logos",
+    "caption": "高雄港邊造型室窗景",
+    "alt": "高雄港邊造型室窗景"
+  },
+  {
+    "id": "IMG-010",
+    "file": "images/IMG-010.webp",
+    "section": "公益足跡",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Photograph, 4:3: close-up of two pairs of hands at a community center table, a younger caregiver's hands gently draping a soft teal silk scarf over the hands of an elderly person, a small hand mirror and a comb on the table, warm natural light, tender and respectful, cream and teal palette, faces not shown, no text, no letters, no logos",
+    "caption": "外觀照顧：為長輩披上絲巾的雙手",
+    "alt": "為長輩披上絲巾的雙手"
+  },
+  {
+    "id": "IMG-011",
+    "file": "images/IMG-011.webp",
+    "section": "聯絡與連結",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Editorial still-life photograph, wide 16:9: an elegant consultation corner with a cream sofa, a small round table holding two teacups, an open appointment planner with blank pages, a fountain pen and a bouquet of pale pink roses, a garment rack with neat blazers softly blurred behind, warm afternoon light, cream, blush and deep teal palette, inviting, no people, no text, no letters, no logos",
+    "caption": "諮詢角落：沙發、茶杯、預約本",
+    "alt": "諮詢角落的沙發與預約本"
+  }
+]
