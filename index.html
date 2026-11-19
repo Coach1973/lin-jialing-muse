@@ -22,18 +22,18 @@ h1,h2,h3,p,li{text-wrap:pretty}
 h2{font-family:var(--serif);font-size:clamp(34px,4vw,50px);line-height:1.3;margin:0 0 14px;color:var(--teal2)}
 h3{font-family:var(--serif);font-size:26px;line-height:1.45;margin:0 0 8px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-section{padding:88px 0}
+section{padding:68px 0}
 .look{font-family:var(--lat);font-style:italic;font-size:24px;letter-spacing:.08em;color:var(--rose);margin:0 0 6px;display:flex;align-items:center;gap:14px}
 .look::after{content:"";height:1px;width:80px;background:var(--gold)}
 .lead{font-size:22px;color:var(--mute);max-width:760px;margin:0 0 36px}
-.src{font-size:20px;color:var(--mute)}
+.src{font-size:21px;color:var(--mute)}
 /* drape divider: seasonal colour band */
 .drape{height:14px;background:linear-gradient(90deg,#e98a6d 0 25%,#e9b8b0 25% 50%,#8d8a4f 50% 75%,#0f5c5e 75%)}
 /* top bar */
 .top{position:sticky;top:0;z-index:40;background:rgba(248,243,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{font-family:var(--lat);font-size:28px;font-weight:600;letter-spacing:.12em;color:var(--teal);text-decoration:none}
-.top nav{display:flex;gap:22px;font-size:20px}
+.top nav{display:flex;gap:20px;font-size:21px}
 .top nav a{text-decoration:none;color:var(--mute)}
 .top nav a:hover{color:var(--teal)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:10px 26px;border-radius:999px;font-size:20px;font-weight:700;text-decoration:none;border:2px solid var(--teal);color:var(--teal);background:transparent;transition:.25s}
@@ -43,45 +43,46 @@ section{padding:88px 0}
 /* hero */
 .hero{position:relative;padding:64px 0 80px;overflow:hidden}
 .hero-bg{position:absolute;inset:0;z-index:0}
-.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.22;filter:saturate(.9)}
-.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--cream) 30%,rgba(248,243,236,.7) 70%,rgba(248,243,236,.4))}
+.hero-bg{background:radial-gradient(circle at 78% 42%,rgba(233,184,176,.42) 0,rgba(233,184,176,0) 38%),radial-gradient(circle at 92% 88%,rgba(15,92,94,.14) 0,rgba(15,92,94,0) 30%),radial-gradient(rgba(184,137,74,.16) 1.2px,transparent 1.6px) 0 0/22px 22px,linear-gradient(120deg,#fbf7f1,#f3ebe0)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--cream) 34%,rgba(248,243,236,0) 70%)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 .eyebrow{font-family:var(--lat);font-size:24px;letter-spacing:.2em;color:var(--rose);margin:0 0 8px}
 .hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(54px,7vw,92px);line-height:1.12;margin:0 0 6px;color:var(--teal2)}
 .hero h1 small{display:block;font-family:var(--lat);font-style:italic;font-weight:500;font-size:.5em;color:var(--gold);letter-spacing:.06em}
 .hero .tagline{font-family:var(--serif);font-size:clamp(25px,2.4vw,31px);line-height:1.6;margin:18px 0 22px;max-width:640px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;padding:0;list-style:none}
-.chips li{font-size:20px;padding:6px 18px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--teal2);font-weight:500}
+.chips li{font-size:21px;padding:6px 18px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--teal2);font-weight:500}
 .cta{display:flex;flex-wrap:wrap;gap:10px}.cta .btn{padding:10px 20px}
 /* vanity mirror frame */
 .mirror{position:relative;justify-self:center;width:min(380px,100%);padding:30px;border-radius:200px 200px 28px 28px;background:linear-gradient(160deg,#16393a,#0b2d2e);box-shadow:0 30px 60px -30px rgba(11,45,46,.6)}
-.mirror img{width:100%;aspect-ratio:400/683;object-position:50% 20%;object-fit:cover;border-radius:170px 170px 14px 14px;background:#7f7a79}
+.mirror img{width:100%;aspect-ratio:530/783;object-position:50% 0%;object-fit:cover;border-radius:170px 170px 14px 14px;background:#7f7a79}
 .bulb{position:absolute;width:16px;height:16px;border-radius:50%;background:#fff6dc;box-shadow:0 0 14px 5px rgba(255,214,140,.75)}
-.mirror figcaption{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);white-space:nowrap;font-size:20px;background:var(--paper);border:1px solid var(--line);padding:4px 18px;border-radius:999px;color:var(--teal2)}
+.mirror figcaption{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);white-space:nowrap;font-size:21px;background:var(--paper);border:1px solid var(--line);padding:4px 18px;border-radius:999px;color:var(--teal2)}
 /* numbers */
 .nums{background:var(--teal2);color:#fdf8f1}
 .nums h2{color:#fdf8f1}.nums .look{color:var(--blush)}.nums .lead{color:#d8e3e0}
-.nums-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
-.nums-img img{border-radius:18px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.nums-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:stretch}
+.nums-img{display:flex;min-height:100%}
+.nums-img img{border-radius:18px;width:100%;height:100%;min-height:420px;object-fit:cover}
 .stat-list{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .stat{background:rgba(255,255,255,.07);border:1px solid rgba(233,184,176,.35);border-radius:16px;padding:20px 22px}
 .stat b{display:block;font-family:var(--lat);font-weight:600;font-size:58px;line-height:1.05;color:#ffe9d6;font-variant-numeric:tabular-nums}
 .stat span{display:block;font-size:22px;line-height:1.5}
 .stat b .cnt{display:inline;font-size:inherit;line-height:inherit}
-.stat em{display:block;font-style:normal;font-size:20px;color:#bcd0cc;margin-top:6px}
+.stat em{display:block;font-style:normal;font-size:21px;color:#bcd0cc;margin-top:6px}
 /* career */
 .moments{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 36px}
 .moments figure{margin:0}
 .moments img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px}
-.moments figcaption{font-size:20px;color:var(--mute);margin-top:6px}
+.moments figcaption{font-size:21px;color:var(--mute);margin-top:6px}
 .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .col{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;padding:22px}
 .col:nth-child(2){border-top-color:var(--rose)}.col:nth-child(3){border-top-color:var(--gold)}.col:nth-child(4){border-top-color:#8d8a4f}
 .col h3{font-size:25px;color:var(--teal2)}
 .col ul{margin:0;padding:0;list-style:none}
-.col li{padding:10px 0;border-top:1px dashed var(--line);font-size:20px;line-height:1.6}
+.col li{padding:10px 0;border-top:1px dashed var(--line);font-size:21px;line-height:1.6}
 .col li:first-child{border-top:0}
-.col li b{display:block;font-size:20px;color:var(--rose);font-family:var(--lat);letter-spacing:.04em}
+.col li b{display:block;font-size:21px;color:var(--rose);font-family:var(--lat);letter-spacing:.04em}
 /* skills */
 .skills{background:var(--paper)}
 .sk-big{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;margin-bottom:24px;align-items:start}
@@ -90,28 +91,31 @@ section{padding:88px 0}
 .hot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:0;background:rgba(255,233,214,.95);color:var(--teal2);font:700 20px var(--sans);cursor:pointer;box-shadow:0 0 0 6px rgba(255,233,214,.35);animation:pulse 2.4s infinite}
 .hot.on{background:var(--rose);color:#fff}
 @keyframes pulse{50%{box-shadow:0 0 0 14px rgba(255,233,214,0)}}
-.laser{position:absolute;height:2px;background:linear-gradient(90deg,#fff,var(--blush));transform-origin:left center;transform:scaleX(0);transition:transform .45s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.laser{display:none;position:absolute;height:2px;background:linear-gradient(90deg,#fff,var(--blush));transform-origin:left center;transform:scaleX(0);transition:transform .45s cubic-bezier(.16,1,.3,1);pointer-events:none}
 .hotcard{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:24px}
 .hotcard .n{font-family:var(--lat);font-size:24px;color:var(--rose)}
 .hotcard h3{color:var(--teal2)}
 .hotcard p{font-size:22px;margin:0}
 .hotnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.hotnav button{font-size:20px;min-height:44px;padding:4px 14px;border-radius:999px;border:1px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+.hotnav button{font-size:21px;min-height:44px;padding:4px 14px;border-radius:999px;border:1px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
 .hotnav button.on{background:var(--teal);color:#fff}
 .sk-small{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .sk{background:var(--cream);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .sk img{width:100%;aspect-ratio:1/1;object-fit:cover}
 .sk div{padding:16px 18px 20px}
-.sk p{font-size:20px;line-height:1.6;margin:0;color:var(--mute)}
+.sk p{font-size:21px;line-height:1.6;margin:0;color:var(--mute)}
 .programs{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
-.programs li{font-size:20px;padding:8px 18px;border-radius:12px;background:#eef4f2;color:var(--teal2);border:1px solid #cfe0dc}
+.programs li{font-size:21px;padding:8px 18px;border-radius:12px;background:#eef4f2;color:var(--teal2);border:1px solid #cfe0dc}
 /* story */
 .story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
 .story-side{position:sticky;top:96px}
 .story-side img{border-radius:18px;width:100%;aspect-ratio:16/9;object-fit:cover}
+.story-side{position:static!important}
+.side-shot{margin:22px 0 0}.side-shot img{aspect-ratio:1000/458}
+.side-shot figcaption{font-size:21px;color:var(--mute);margin-top:6px}
 .quote{margin:24px 0 0;padding:26px 28px;background:var(--teal2);color:#fdf8f1;border-radius:18px}
 .quote p{font-family:var(--serif);font-size:28px;line-height:1.6;margin:0 0 10px}
-.quote cite{font-style:normal;font-size:20px;color:#cfe0dc}
+.quote cite{font-style:normal;font-size:21px;color:#cfe0dc}
 .tl{list-style:none;margin:0;padding:0 0 0 28px;border-left:2px solid var(--gold)}
 .tl li{position:relative;padding:0 0 24px}
 .tl li::before{content:"";position:absolute;left:-37px;top:10px;width:16px;height:16px;border-radius:50%;background:var(--cream);border:3px solid var(--teal)}
@@ -124,16 +128,20 @@ section{padding:88px 0}
 .care-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-bottom:30px}
 .care-top img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
 .slogan{font-family:var(--serif);font-size:32px;line-height:1.5;color:var(--teal2);margin:0 0 14px}
-.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.mode{background:var(--paper);border-radius:16px;padding:22px;border:1px solid #cfe0dc}
-.mode b{font-family:var(--lat);font-size:30px;color:var(--rose)}
-.mode p{font-size:21px;margin:0}
+.modes-h{font-size:21px;color:var(--mute);margin:0 0 12px;font-weight:700}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.mode{position:relative;display:flex;gap:16px;align-items:flex-start;background:var(--paper);border-radius:16px;padding:20px 22px;border:1px solid #cfe0dc}
+.mode b{font-family:var(--lat);font-size:34px;line-height:1;color:var(--rose);flex:none;padding-top:4px}
+.mode h3{margin:0 0 4px}
+.mode p{font-size:21px;line-height:1.6;margin:0}
+.mode:not(:last-child)::after{content:"→";position:absolute;right:-15px;top:50%;transform:translateY(-50%);z-index:2;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-size:20px;line-height:28px;text-align:center}
 .ctl{margin-top:26px;list-style:none;padding:0}
 .ctl li{background:var(--paper);border-left:4px solid var(--teal);border-radius:10px;padding:14px 18px;margin-bottom:12px;font-size:21px}
 .ctl li b{color:var(--rose);margin-right:10px}
 /* media */
-.marquee{overflow:hidden;border-block:1px solid var(--line);padding:12px 0;margin-bottom:30px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq{display:flex;gap:48px;width:max-content;animation:mq 22s linear infinite;animation-play-state:paused}
+.marquee{border-block:1px solid var(--line);padding:12px 0;margin-bottom:30px}
+.mq{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px}
+.mq span:nth-child(n+8){display:none}
 .mq.run{animation-play-state:running}
 .marquee:hover .mq{animation-play-state:paused}
 .mq span{font-family:var(--serif);font-size:24px;color:var(--teal2);white-space:nowrap}
@@ -142,11 +150,11 @@ section{padding:88px 0}
 .mfeat{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;margin-bottom:26px}
 .mfeat-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:755/504}
 .mfeat-body{padding:30px}
-.tag{font-size:20px;color:var(--rose);margin:0 0 6px;font-weight:700}
-.meta{font-size:20px;color:var(--mute);margin:0 0 8px}
-.more{font-size:20px;color:var(--teal);font-weight:700}
+.tag{font-size:21px;color:var(--rose);margin:0 0 6px;font-weight:700}
+.meta{font-size:21px;color:var(--mute);margin:0 0 8px}
+.more{font-size:21px;color:var(--teal);font-weight:700}
 .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 20px}
-.filters button{font-size:20px;min-height:46px;padding:4px 18px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.filters button{font-size:21px;min-height:46px;padding:4px 18px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .filters button.on{background:var(--teal);border-color:var(--teal);color:#fff}
 .filters .share{border-style:dashed;color:var(--teal)}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
@@ -154,12 +162,13 @@ section{padding:88px 0}
 .mcard:hover{transform:translateY(-4px)}
 .mcard-img{aspect-ratio:16/10;overflow:hidden;background:#ddd}
 .mcard-img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.mcard-img.fit img{object-fit:contain;object-position:50% 50%}
 .mcard-body{padding:14px 18px 18px}
 .mcard-body h3{font-size:22px}
 .mcard-txt{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--teal2),#3c6f6c);color:#fff}
-.mcard-txt span{font-size:20px;letter-spacing:.3em;color:var(--blush)}
+.mcard-txt span{font-size:21px;letter-spacing:.3em;color:var(--blush)}
 .mcard-txt b{font-family:var(--lat);font-size:52px;line-height:1}
-.mcard-txt i{font-style:normal;font-size:20px}
+.mcard-txt i{font-style:normal;font-size:21px}
 .hide{display:none!important}
 /* photo wall */
 .pwall{columns:4 240px;column-gap:14px}
@@ -167,31 +176,32 @@ section{padding:88px 0}
 .pw-btn{display:block;padding:0;border:0;width:100%;cursor:zoom-in;background:none}
 .pw img{width:100%;height:auto;opacity:0;transition:opacity .5s}
 .pw img.ld{opacity:1}
-.pw figcaption{font-size:20px;padding:8px 12px;color:var(--mute);line-height:1.45}
+.pw figcaption{font-size:21px;padding:8px 12px;color:var(--mute);line-height:1.45}
 .lb{position:fixed;inset:0;z-index:90;background:rgba(10,30,31,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
 .lb.open{display:flex}
 .lb img{max-height:80vh;max-width:92vw;object-fit:contain;border-radius:8px}
-.lb p{color:#fff;font-size:20px}
+.lb p{color:#fff;font-size:21px}
 .lb button{position:absolute;font-size:22px;min-width:56px;min-height:56px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
 .lb .x{top:16px;right:16px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
 /* contact */
 .contact{background:var(--paper)}
-.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.ct-grid img{border-radius:18px;width:100%;aspect-ratio:16/9;object-fit:cover}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+.ct-grid figure{display:flex}
+.ct-grid img{border-radius:18px;width:100%;height:100%;min-height:320px;object-fit:cover}
 .links{list-style:none;margin:0;padding:0}
 .links li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:22px;flex-wrap:wrap}
-.links li span{color:var(--mute);font-size:20px}
+.links li span{color:var(--mute);font-size:21px}
 .links a{color:var(--teal);font-weight:700;word-break:break-all}
-footer{background:var(--teal2);color:#e9f0ee;padding:40px 0;font-size:20px}
+footer{background:var(--teal2);color:#e9f0ee;padding:36px 0;font-size:21px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:center}
 footer a{color:#fff}
 /* nav dots */
 .dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:12px}
 .dots a{display:block;width:8px;height:8px;border-radius:8px;background:#b9aea0;position:relative;transition:height .3s}
 .dots a.on{height:22px;background:var(--teal)}
-.dots a span{position:absolute;right:18px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:20px;background:var(--paper);padding:2px 10px;border-radius:8px;border:1px solid var(--line);opacity:0;pointer-events:none;transition:.2s}
+.dots a span{position:absolute;right:18px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:21px;background:var(--paper);padding:2px 10px;border-radius:8px;border:1px solid var(--line);opacity:0;pointer-events:none;transition:.2s}
 .dots a:hover span{opacity:1}
-.totop{position:fixed;right:18px;bottom:18px;z-index:30;font-size:20px;min-height:50px;padding:6px 18px;border-radius:999px;border:0;background:var(--teal);color:#fff;cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
+.totop{position:fixed;right:18px;bottom:18px;z-index:30;font-size:21px;min-height:50px;padding:6px 18px;border-radius:999px;border:0;background:var(--teal);color:#fff;cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
 .totop.show{opacity:1;pointer-events:auto}
 /* rise */
 .js .rise{opacity:0;clip-path:inset(0 0 100%);transform:translateY(28px);transition:opacity .8s,clip-path .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
@@ -200,9 +210,11 @@ footer a{color:#fff}
  .hero .wrap,.nums-grid,.sk-big,.story-grid,.care-top,.ct-grid,.mfeat{grid-template-columns:1fr}
  .cols{grid-template-columns:1fr 1fr}.sk-small{grid-template-columns:1fr 1fr}
  .story-side{position:static}.top nav{display:none}.dots{display:none}
+ .modes{grid-template-columns:1fr}.mode:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}
+ .nums-img img{min-height:0;aspect-ratio:3/2}.ct-grid img{min-height:0;aspect-ratio:16/9}
 }
 @media (max-width:640px){
- .wrap{padding:0 18px}section{padding:60px 0}
+ .wrap{padding:0 18px}section{padding:52px 0}
  .cols,.moments,.modes{grid-template-columns:1fr}
  .stat-list{grid-template-columns:1fr}.stat b{font-size:48px}
  .sk-small{grid-template-columns:1fr}
@@ -223,7 +235,7 @@ footer a{color:#fff}
 </div></header>
 <main>
 <section class="hero" id="top" data-nav="開場">
- <div class="hero-bg"><img data-slot="IMG-001" src="images/IMG-001.webp" alt="後台化妝鏡與色彩診斷布" width="1000" height="563" class=""  decoding="async"></div>
+ <div class="hero-bg" aria-hidden="true"></div>
  <div class="wrap">
   <div>
    <p class="eyebrow">LAVision Image 荷緻形象</p>
@@ -238,7 +250,7 @@ footer a{color:#fff}
    </div>
   </div>
   <figure class="mirror" id="mirror">
-   <img src="images/H-01.webp" alt="林佳伶 Lavi 本人形象照" width="400" height="683" style="background:#c9c9c9">
+   <img src="data:image/webp;base64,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" alt="林佳伶 Lavi 本人形象照" width="530" height="783" style="background:#c9cbcd">
    <figcaption>形象，讓專業被看見</figcaption>
   </figure>
  </div>
@@ -255,7 +267,7 @@ footer a{color:#fff}
     <div class="stat"><b><span class="cnt" data-to="13">13</span>+</b><span>年影劇、舞台與商務形象經驗</span><em>出處：LAVision 官網「我們在高雄13年」</em></div>
     <div class="stat"><b><span class="cnt" data-to="1000">1000</span>+</b><span>位新娘造型服務</span><em>出處：LAVision 官網課程頁</em></div>
     <div class="stat"><b><span class="cnt" data-to="580">580</span></b><span>位專業人士形象服務</span><em>出處：LAVision 官網課程頁</em></div>
-    <div class="stat"><b><span class="cnt" data-to="2021">2021</span></b><span>荷緻時尚造型館設立</span><em>出處：商業登記資料</em></div>
+    <div class="stat"><b>2021</b><span>荷緻時尚造型館設立</span><em>出處：商業登記資料</em></div>
    </div>
   </div>
   <figure class="nums-img" style="margin:0"><img data-slot="IMG-002" src="images/IMG-002.webp" alt="四季色彩診斷布與色票" width="1000" height="667" class="" loading="lazy" decoding="async"></figure>
@@ -300,7 +312,7 @@ footer a{color:#fff}
   <h2 class="rise">專長：從色彩到鏡頭，一套帶得走的形象</h2>
   <p class="lead">點圖上的亮點，看一套商務形象是怎麼一層一層搭起來的。</p>
   <div class="sk-big">
-   <figure class="hotfig" id="hotfig"><img data-slot="IMG-004" src="images/IMG-004.webp" alt="西裝外套、襯衫與色票情緒板" width="1000" height="750" class="" loading="lazy" decoding="async"><div class="laser" id="laser"></div><button type="button" class="hot" style="left:20%;top:55%" data-i="0" aria-label="亮點：商務西裝外套"><span>1</span></button><button type="button" class="hot" style="left:34%;top:30%" data-i="1" aria-label="亮點：離臉最近的「提案色」"><span>2</span></button><button type="button" class="hot" style="left:72%;top:26%" data-i="2" aria-label="亮點：色票情緒板"><span>3</span></button><button type="button" class="hot" style="left:74%;top:84%" data-i="3" aria-label="亮點：量身與配件"><span>4</span></button></figure>
+   <figure class="hotfig" id="hotfig"><img data-slot="IMG-004" src="images/IMG-004.webp" alt="西裝外套、襯衫與色票情緒板" width="1000" height="750" class="" loading="lazy" decoding="async"><div class="laser" id="laser"></div><button type="button" class="hot" style="left:20%;top:55%" data-i="0" aria-label="亮點：商務西裝外套"><span>1</span></button><button type="button" class="hot" style="left:34%;top:30%" data-i="1" aria-label="亮點：內搭襯衫的「提案色」"><span>2</span></button><button type="button" class="hot" style="left:72%;top:26%" data-i="2" aria-label="亮點：色票情緒板"><span>3</span></button><button type="button" class="hot" style="left:74%;top:84%" data-i="3" aria-label="亮點：量身與配件"><span>4</span></button></figure>
    <div class="hotcard" aria-live="polite">
     <p class="tag">最強項｜形象管理與商務形象升級</p>
     <p class="n" id="hn">亮點 1</p><h3 id="ht">商務西裝外套</h3><p id="hd">依 TPO（時間、身分、場合）挑正式度，見高層或正式客戶時，西裝外套是女性職場基本盤。</p>
@@ -326,6 +338,7 @@ footer a{color:#fff}
    <h2 class="rise">生活事蹟：在高雄，替人重新打開視野</h2>
    <img data-slot="IMG-009" src="images/IMG-009.webp" alt="高雄港邊造型室窗景" width="1000" height="563" class="" loading="lazy" decoding="async">
    <blockquote class="quote"><p class="rise">「形象不只是外表，而是讓你的人、你的角色、你的內容，對外說同一個故事。」</p><cite>出處：LAVision 官網專欄〈提案簡報穿什麼？〉，2026/10/31</cite></blockquote>
+   <figure class="side-shot"><img src="images/P-04.webp" alt="雜誌風宣傳照成品" width="1000" height="458" style="background:#b7aca0" loading="lazy" decoding="async"><figcaption>雜誌風宣傳照成品，來自 LAVision 官網</figcaption></figure>
   </div>
   <ol class="tl">
    <li><b>起步</b><h3>從舞台與選美後台出發</h3><p>擔任選美指定造型師、舞台巡演造型與校園社團造型講師，練出影劇舞台的眼光。</p><span class="src">出處：BCI 講師介紹頁</span></li>
@@ -352,10 +365,11 @@ footer a{color:#fff}
    </div>
    <figure style="margin:0"><img data-slot="IMG-010" src="images/IMG-010.webp" alt="為長輩披上絲巾的雙手" width="1000" height="750" class="" loading="lazy" decoding="async"></figure>
   </div>
+  <p class="modes-h">ACF 推動順序（經濟日報 2026/10/01 報導）</p>
   <div class="modes">
-   <div class="mode"><b>01</b><h3>社區服務</h3><p>從社區開始提供外觀照顧服務，先了解個人需求再執行。</p></div>
-   <div class="mode"><b>02</b><h3>高齡者服務</h3><p>把形象專業延伸到高齡族群的生活需求。</p></div>
-   <div class="mode"><b>03</b><h3>人才培訓與企業 ESG</h3><p>招募醫護、社工或心理背景人才，培訓成「外觀照顧引導者」，並與企業 ESG 合作。</p></div>
+   <div class="mode"><b>01</b><div><h3>社區服務</h3><p>第一步從社區開始，先了解每個人的需求，再提供外觀照顧。</p></div></div>
+   <div class="mode"><b>02</b><div><h3>高齡者服務</h3><p>第二步把色彩、造型與形象管理，延伸到長輩的日常生活。</p></div></div>
+   <div class="mode"><b>03</b><div><h3>人才培訓與企業 ESG</h3><p>招募醫護、社工或心理背景人才，培訓成「外觀照顧引導者」，再與企業 ESG 合作。</p></div></div>
   </div>
   <ul class="ctl">
    <li><b>2026</b>與多維教育發展協會合作，開設可申請勞動部婦女再就業計畫獎勵的職場形象課程（出處：方格子 vocus、LAVision 官網）</li>
@@ -372,13 +386,13 @@ footer a{color:#fff}
   <a class="mfeat" href="https://money.udn.com/money/story/5635/9786243?from=edn_related_storybottom" target="_blank" rel="noopener"><div class="mfeat-img"><img src="images/M-01.webp" alt="經濟日報報導縮圖" width="755" height="504" style="background:#bebfc0" loading="lazy" decoding="async"></div><div class="mfeat-body"><p class="tag">精選報導・新聞報導</p><h3>響應健康深耕專案與醫療永續發展 荷緻形象推動ACF外觀照顧計畫</h3><p class="meta">經濟日報｜2026/10/01</p><p>林佳伶在南台灣醫療永續與健康深耕 ESG 供應鏈媒合論壇提出「外觀照顧計畫」，把色彩、造型與形象管理延伸到社區與高齡服務。</p><span class="more">看原文 →</span></div></a>
   <div class="filters" data-for="mgrid" data-key="media"></div>
   <div class="mgrid" id="mgrid">
-  <a class="mcard" data-tags="活動受邀" href="https://web30.pro/article_view.php?mac=aaron&group=Tcb&id=2561" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-03.webp" alt="台灣社商商會報導縮圖" width="1000" height="525" style="background:#7a5a5b" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">台灣社商商會｜2026/10/01｜活動受邀</p><h3>「品樂商匯」商務交流會：造型產業／個人品牌實務案例</h3></div></a>
-<a class="mcard" data-tags="課程" href="https://vocus.cc/article/6a6472e1fd8978000116520d" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-02.webp" alt="方格子 vocus報導縮圖" width="1000" height="525" style="background:#a3a2a2" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">方格子 vocus｜2026｜課程</p><h3>個人色彩提升職場軟實力實戰班</h3></div></a>
-<a class="mcard" data-tags="活動受邀" href="https://www.accupass.com/event/2511111745107345712300" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-04.webp" alt="ACCUPASS報導縮圖" width="1000" height="500" style="background:#b57591" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">ACCUPASS｜2025/12/19｜活動受邀</p><h3>永續時尚美學展：LAVision 荷緻形象參展</h3></div></a>
-<a class="mcard" data-tags="專欄" href="https://lavisiontw.com/proposal-outfit-strategy/" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-05.webp" alt="LAVision 專欄報導縮圖" width="1000" height="573" style="background:#cac8c4" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">LAVision 專欄｜2026/10/31｜專欄</p><h3>提案簡報穿什麼？3個技巧打造專業提案穿搭</h3></div></a>
-<a class="mcard" data-tags="專欄" href="https://lavisiontw.com/15-min-workday-routine/" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-07.webp" alt="LAVision 專欄報導縮圖" width="768" height="455" style="background:#dad0ca" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">LAVision 專欄｜2026/08/23｜專欄</p><h3>15分鐘出門術：上班妝＋穿搭一次搞定</h3></div></a>
+  <a class="mcard" data-tags="活動受邀" href="https://web30.pro/article_view.php?mac=aaron&group=Tcb&id=2561" target="_blank" rel="noopener"><div class="mcard-img fit"><img src="images/M-03.webp" alt="台灣社商商會報導縮圖" width="1000" height="525" style="background:#7a5a5b" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">台灣社商商會｜2026/10/01｜活動受邀</p><h3>「品樂商匯」商務交流會：造型產業／個人品牌實務案例</h3></div></a>
+<a class="mcard" data-tags="課程" href="https://vocus.cc/article/6a6472e1fd8978000116520d" target="_blank" rel="noopener"><div class="mcard-img fit"><img src="images/M-02.webp" alt="方格子 vocus報導縮圖" width="1000" height="525" style="background:#a3a2a2" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">方格子 vocus｜2026｜課程</p><h3>個人色彩提升職場軟實力實戰班</h3></div></a>
+<a class="mcard" data-tags="活動受邀" href="https://www.accupass.com/event/2511111745107345712300" target="_blank" rel="noopener"><div class="mcard-img fit"><img src="images/M-04.webp" alt="ACCUPASS報導縮圖" width="1000" height="500" style="background:#b57591" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">ACCUPASS｜2025/12/19｜活動受邀</p><h3>永續時尚美學展：LAVision 荷緻形象參展</h3></div></a>
+<a class="mcard" data-tags="專欄" href="https://lavisiontw.com/proposal-outfit-strategy/" target="_blank" rel="noopener"><div class="mcard-img fit"><img src="images/M-05.webp" alt="LAVision 專欄報導縮圖" width="1000" height="573" style="background:#cac8c4" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">LAVision 專欄｜2026/10/31｜專欄</p><h3>提案簡報穿什麼？3個技巧打造專業提案穿搭</h3></div></a>
+<a class="mcard" data-tags="專欄" href="https://lavisiontw.com/15-min-workday-routine/" target="_blank" rel="noopener"><div class="mcard-img fit"><img src="images/M-07.webp" alt="LAVision 專欄報導縮圖" width="768" height="455" style="background:#dad0ca" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">LAVision 專欄｜2026/08/23｜專欄</p><h3>15分鐘出門術：上班妝＋穿搭一次搞定</h3></div></a>
 <a class="mcard" data-tags="客戶分享" href="http://livi1233.pixnet.net/blog/post/340930345" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-06.webp" alt="痞客邦報導縮圖" width="668" height="1000" style="background:#605d5f" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">痞客邦｜2023/08/06｜客戶分享</p><h3>荷緻形象聯名錄・戰隊拍廣告級形象照</h3></div></a>
-<a class="mcard" data-tags="專欄" href="https://lavisiontw.com/dei-women-leadership/" target="_blank" rel="noopener"><div class="mcard-img"><img src="images/M-08.webp" alt="LAVision 專欄報導縮圖" width="768" height="432" style="background:#cfc6bd" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">LAVision 專欄｜2026/07/28｜專欄</p><h3>女性領導力，不只是能力，更是被看見的力量</h3></div></a>
+<a class="mcard" data-tags="專欄" href="https://lavisiontw.com/dei-women-leadership/" target="_blank" rel="noopener"><div class="mcard-img fit"><img src="images/M-08.webp" alt="LAVision 專欄報導縮圖" width="768" height="432" style="background:#cfc6bd" loading="lazy" decoding="async"></div><div class="mcard-body"><p class="meta">LAVision 專欄｜2026/07/28｜專欄</p><h3>女性領導力，不只是能力，更是被看見的力量</h3></div></a>
 <a class="mcard" data-tags="影音" href="https://www.facebook.com/reel/1035961009293434/" target="_blank" rel="noopener"><div class="mcard-img"><div class="mcard-txt" aria-hidden="true"><span>REEL</span><b>LAVi</b><i>妝髮造型紀錄</i></div></div><div class="mcard-body"><p class="meta">Facebook Reel｜2026/07/22｜影音</p><h3>感謝 LAVi 老師為平面媒體採訪打點妝髮造型</h3></div></a>
   </div>
  </div>
@@ -388,45 +402,39 @@ footer a{color:#fff}
  <div class="wrap">
   <p class="look">Look 07</p>
   <h2 class="rise">照片牆：荷緻形象的作品與現場</h2>
-  <p class="lead">照片來自 LAVision 官網作品集與公開報導，點開可放大、用左右鍵切換。</p>
+  <p class="lead">照片來自 LAVision 官網作品集與公開報導（客戶作品不列姓名），點開可放大、用左右鍵切換。</p>
   <div class="filters" data-for="pwall" data-key="photo"></div>
   <div class="pwall" id="pwall">
-  <figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="0" aria-label="放大：林佳伶 Lavi"><img src="images/P-01.webp" alt="林佳伶 Lavi" width="265" height="535" style="aspect-ratio:265/535;background:#7f7a79" loading="lazy" decoding="async"></button><figcaption>林佳伶 Lavi</figcaption></figure>
+<figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="0" aria-label="放大：林佳伶 Lavi・格紋外套形象照"><img src="images/P-01.webp" alt="林佳伶 Lavi・格紋外套形象照" width="265" height="535" style="aspect-ratio:265/535;background:#7f7a79" loading="lazy" decoding="async"></button><figcaption>林佳伶 Lavi・格紋外套形象照</figcaption></figure>
 <figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="1" aria-label="放大：LAVision 課程教學現場"><img src="images/P-02.webp" alt="LAVision 課程教學現場" width="1000" height="458" style="aspect-ratio:1000/458;background:#777673" loading="lazy" decoding="async"></button><figcaption>LAVision 課程教學現場</figcaption></figure>
-<figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="2" aria-label="放大：個人色彩分析工具"><img src="images/P-03.webp" alt="個人色彩分析工具" width="1000" height="458" style="aspect-ratio:1000/458;background:#9e948c" loading="lazy" decoding="async"></button><figcaption>個人色彩分析工具</figcaption></figure>
-<figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="3" aria-label="放大：雜誌風宣傳照成品"><img src="images/P-04.webp" alt="雜誌風宣傳照成品" width="1000" height="458" style="aspect-ratio:1000/458;background:#b7aca0" loading="lazy" decoding="async"></button><figcaption>雜誌風宣傳照成品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="4" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-05.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#611723" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="5" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-06.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#9b9da7" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="6" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-07.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#272324" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="7" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-08.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#9b9da7" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="8" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-09.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#c2c2c6" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="9" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-10.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#2e1933" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="10" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-11.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#6e7079" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="11" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-12.webp" alt="荷緻形象・商務形象照作品" width="1000" height="667" style="aspect-ratio:1000/667;background:#afa89c" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="12" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-13.webp" alt="荷緻形象・商務形象照作品" width="625" height="1000" style="aspect-ratio:625/1000;background:#aea9a8" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="13" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-14.webp" alt="荷緻形象・商務形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#c2baae" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="14" aria-label="放大：荷緻形象・商務形象照作品"><img src="images/P-15.webp" alt="荷緻形象・商務形象照作品" width="1000" height="667" style="aspect-ratio:1000/667;background:#b6b4b7" loading="lazy" decoding="async"></button><figcaption>荷緻形象・商務形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="15" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-16.webp" alt="荷緻形象・女性形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#bbb7b7" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="16" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-17.webp" alt="荷緻形象・女性形象照作品" width="595" height="891" style="aspect-ratio:595/891;background:#5f5c5e" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="17" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-18.webp" alt="荷緻形象・女性形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#3f3835" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="18" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-19.webp" alt="荷緻形象・女性形象照作品" width="668" height="1000" style="aspect-ratio:668/1000;background:#9a887e" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="19" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-20.webp" alt="荷緻形象・女性形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#b7a38e" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="20" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-21.webp" alt="荷緻形象・女性形象照作品" width="634" height="1000" style="aspect-ratio:634/1000;background:#d0cabd" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="21" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-22.webp" alt="荷緻形象・女性形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#b7b2ae" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="22" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-23.webp" alt="荷緻形象・女性形象照作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#66847e" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="23" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-24.webp" alt="荷緻形象・女性形象照作品" width="1000" height="668" style="aspect-ratio:1000/668;background:#6f6664" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="24" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-25.webp" alt="荷緻形象・女性形象照作品" width="668" height="1000" style="aspect-ratio:668/1000;background:#9b8e83" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="25" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-26.webp" alt="荷緻形象・女性形象照作品" width="1000" height="668" style="aspect-ratio:1000/668;background:#af9a8f" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="26" aria-label="放大：林佳伶 Lavi"><img src="images/P-27.webp" alt="林佳伶 Lavi" width="667" height="1000" style="aspect-ratio:667/1000;background:#aeaeae" loading="lazy" decoding="async"></button><figcaption>林佳伶 Lavi</figcaption></figure>
-<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="27" aria-label="放大：荷緻形象・女性形象照作品"><img src="images/P-28.webp" alt="荷緻形象・女性形象照作品" width="818" height="1000" style="aspect-ratio:818/1000;background:#dcbda8" loading="lazy" decoding="async"></button><figcaption>荷緻形象・女性形象照作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="28" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-29.webp" alt="荷緻形象・藝術與舞台造型作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#786b6b" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="29" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-30.webp" alt="荷緻形象・藝術與舞台造型作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#262236" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="30" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-31.webp" alt="荷緻形象・藝術與舞台造型作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#696566" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="31" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-32.webp" alt="荷緻形象・藝術與舞台造型作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#91745c" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="32" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-33.webp" alt="荷緻形象・藝術與舞台造型作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#3c4d26" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="33" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-34.webp" alt="荷緻形象・藝術與舞台造型作品" width="667" height="1000" style="aspect-ratio:667/1000;background:#957f75" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="34" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-35.webp" alt="荷緻形象・藝術與舞台造型作品" width="597" height="1000" style="aspect-ratio:597/1000;background:#63312a" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
-<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="35" aria-label="放大：荷緻形象・藝術與舞台造型作品"><img src="images/P-36.webp" alt="荷緻形象・藝術與舞台造型作品" width="562" height="1000" style="aspect-ratio:562/1000;background:#9c7860" loading="lazy" decoding="async"></button><figcaption>荷緻形象・藝術與舞台造型作品</figcaption></figure>
+<figure class="pw" data-tags="本人與教學現場"><button type="button" class="pw-btn" data-i="2" aria-label="放大：個人色彩分析工具與色票"><img src="images/P-03.webp" alt="個人色彩分析工具與色票" width="1000" height="458" style="aspect-ratio:1000/458;background:#9e948c" loading="lazy" decoding="async"></button><figcaption>個人色彩分析工具與色票</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="3" aria-label="放大：紅色背景・深藍襯衫的自信站姿"><img src="images/P-05.webp" alt="紅色背景・深藍襯衫的自信站姿" width="667" height="1000" style="aspect-ratio:667/1000;background:#611723" loading="lazy" decoding="async"></button><figcaption>紅色背景・深藍襯衫的自信站姿</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="4" aria-label="放大：暗調光影・手持名片的主管形象"><img src="images/P-07.webp" alt="暗調光影・手持名片的主管形象" width="667" height="1000" style="aspect-ratio:667/1000;background:#272324" loading="lazy" decoding="async"></button><figcaption>暗調光影・手持名片的主管形象</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="5" aria-label="放大：淺灰西裝搭米白圍巾"><img src="images/P-09.webp" alt="淺灰西裝搭米白圍巾" width="667" height="1000" style="aspect-ratio:667/1000;background:#c2c2c6" loading="lazy" decoding="async"></button><figcaption>淺灰西裝搭米白圍巾</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="6" aria-label="放大：紫藍光影・深藍西裝坐姿"><img src="images/P-10.webp" alt="紫藍光影・深藍西裝坐姿" width="667" height="1000" style="aspect-ratio:667/1000;background:#2e1933" loading="lazy" decoding="async"></button><figcaption>紫藍光影・深藍西裝坐姿</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="7" aria-label="放大：灰色背景・整理領帶的經典商務照"><img src="images/P-11.webp" alt="灰色背景・整理領帶的經典商務照" width="667" height="1000" style="aspect-ratio:667/1000;background:#6e7079" loading="lazy" decoding="async"></button><figcaption>灰色背景・整理領帶的經典商務照</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="8" aria-label="放大：千鳥格外套・高腳椅坐姿"><img src="images/P-13.webp" alt="千鳥格外套・高腳椅坐姿" width="625" height="1000" style="aspect-ratio:625/1000;background:#aea9a8" loading="lazy" decoding="async"></button><figcaption>千鳥格外套・高腳椅坐姿</figcaption></figure>
+<figure class="pw" data-tags="商務形象照"><button type="button" class="pw-btn" data-i="9" aria-label="放大：淺藍西裝外套・自然光工作室"><img src="images/P-14.webp" alt="淺藍西裝外套・自然光工作室" width="667" height="1000" style="aspect-ratio:667/1000;background:#c2baae" loading="lazy" decoding="async"></button><figcaption>淺藍西裝外套・自然光工作室</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="10" aria-label="放大：白襯衫・灰色背景的親切笑容"><img src="images/P-16.webp" alt="白襯衫・灰色背景的親切笑容" width="667" height="1000" style="aspect-ratio:667/1000;background:#bbb7b7" loading="lazy" decoding="async"></button><figcaption>白襯衫・灰色背景的親切笑容</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="11" aria-label="放大：城市建築前・海軍藍外套與皮革包"><img src="images/P-17.webp" alt="城市建築前・海軍藍外套與皮革包" width="595" height="891" style="aspect-ratio:595/891;background:#5f5c5e" loading="lazy" decoding="async"></button><figcaption>城市建築前・海軍藍外套與皮革包</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="12" aria-label="放大：黑金印花洋裝・沉穩知性"><img src="images/P-18.webp" alt="黑金印花洋裝・沉穩知性" width="667" height="1000" style="aspect-ratio:667/1000;background:#3f3835" loading="lazy" decoding="async"></button><figcaption>黑金印花洋裝・沉穩知性</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="13" aria-label="放大：圓框眼鏡・書卷氣的閱讀形象"><img src="images/P-19.webp" alt="圓框眼鏡・書卷氣的閱讀形象" width="668" height="1000" style="aspect-ratio:668/1000;background:#9a887e" loading="lazy" decoding="async"></button><figcaption>圓框眼鏡・書卷氣的閱讀形象</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="14" aria-label="放大：黃色花束・浪漫白紗"><img src="images/P-20.webp" alt="黃色花束・浪漫白紗" width="667" height="1000" style="aspect-ratio:667/1000;background:#b7a38e" loading="lazy" decoding="async"></button><figcaption>黃色花束・浪漫白紗</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="15" aria-label="放大：亮黃背心・明快的白色系穿搭"><img src="images/P-21.webp" alt="亮黃背心・明快的白色系穿搭" width="634" height="1000" style="aspect-ratio:634/1000;background:#d0cabd" loading="lazy" decoding="async"></button><figcaption>亮黃背心・明快的白色系穿搭</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="16" aria-label="放大：花卉印花・白色長版外套"><img src="images/P-22.webp" alt="花卉印花・白色長版外套" width="667" height="1000" style="aspect-ratio:667/1000;background:#b7b2ae" loading="lazy" decoding="async"></button><figcaption>花卉印花・白色長版外套</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="17" aria-label="放大：藍綠荷葉領・桌前的專業形象"><img src="images/P-23.webp" alt="藍綠荷葉領・桌前的專業形象" width="667" height="1000" style="aspect-ratio:667/1000;background:#66847e" loading="lazy" decoding="async"></button><figcaption>藍綠荷葉領・桌前的專業形象</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="18" aria-label="放大：咖啡館場景・薄荷綠上衣"><img src="images/P-24.webp" alt="咖啡館場景・薄荷綠上衣" width="1000" height="668" style="aspect-ratio:1000/668;background:#6f6664" loading="lazy" decoding="async"></button><figcaption>咖啡館場景・薄荷綠上衣</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="19" aria-label="放大：綠牆外景・酒紅上衣"><img src="images/P-25.webp" alt="綠牆外景・酒紅上衣" width="668" height="1000" style="aspect-ratio:668/1000;background:#9b8e83" loading="lazy" decoding="async"></button><figcaption>綠牆外景・酒紅上衣</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="20" aria-label="放大：港邊夕照・薄荷綠襯衫"><img src="images/P-26.webp" alt="港邊夕照・薄荷綠襯衫" width="1000" height="668" style="aspect-ratio:1000/668;background:#af9a8f" loading="lazy" decoding="async"></button><figcaption>港邊夕照・薄荷綠襯衫</figcaption></figure>
+<figure class="pw" data-tags="女性形象照"><button type="button" class="pw-btn" data-i="21" aria-label="放大：杏色背景・白西裝配酒紅內搭"><img src="images/P-28.webp" alt="杏色背景・白西裝配酒紅內搭" width="818" height="1000" style="aspect-ratio:818/1000;background:#dcbda8" loading="lazy" decoding="async"></button><figcaption>杏色背景・白西裝配酒紅內搭</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="22" aria-label="放大：黑色蕾絲・舞台感彩妝"><img src="images/P-29.webp" alt="黑色蕾絲・舞台感彩妝" width="667" height="1000" style="aspect-ratio:667/1000;background:#786b6b" loading="lazy" decoding="async"></button><figcaption>黑色蕾絲・舞台感彩妝</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="23" aria-label="放大：深藍光影・紅色側光的時尚造型"><img src="images/P-30.webp" alt="深藍光影・紅色側光的時尚造型" width="667" height="1000" style="aspect-ratio:667/1000;background:#262236" loading="lazy" decoding="async"></button><figcaption>深藍光影・紅色側光的時尚造型</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="24" aria-label="放大：黑色禮服・低盤髮造型"><img src="images/P-31.webp" alt="黑色禮服・低盤髮造型" width="667" height="1000" style="aspect-ratio:667/1000;background:#696566" loading="lazy" decoding="async"></button><figcaption>黑色禮服・低盤髮造型</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="25" aria-label="放大：白色蕾絲禮服・珍珠項鍊"><img src="images/P-32.webp" alt="白色蕾絲禮服・珍珠項鍊" width="667" height="1000" style="aspect-ratio:667/1000;background:#91745c" loading="lazy" decoding="async"></button><figcaption>白色蕾絲禮服・珍珠項鍊</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="26" aria-label="放大：螢光綠外套・綠色背景的街頭感"><img src="images/P-33.webp" alt="螢光綠外套・綠色背景的街頭感" width="667" height="1000" style="aspect-ratio:667/1000;background:#3c4d26" loading="lazy" decoding="async"></button><figcaption>螢光綠外套・綠色背景的街頭感</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="27" aria-label="放大：紅酒杯・黑色手套的派對造型"><img src="images/P-34.webp" alt="紅酒杯・黑色手套的派對造型" width="667" height="1000" style="aspect-ratio:667/1000;background:#957f75" loading="lazy" decoding="async"></button><figcaption>紅酒杯・黑色手套的派對造型</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="28" aria-label="放大：酒紅絲絨・紅色背景"><img src="images/P-35.webp" alt="酒紅絲絨・紅色背景" width="597" height="1000" style="aspect-ratio:597/1000;background:#63312a" loading="lazy" decoding="async"></button><figcaption>酒紅絲絨・紅色背景</figcaption></figure>
+<figure class="pw" data-tags="藝術與舞台造型"><button type="button" class="pw-btn" data-i="29" aria-label="放大：粉色花枝・柔和杏色調"><img src="images/P-36.webp" alt="粉色花枝・柔和杏色調" width="562" height="1000" style="aspect-ratio:562/1000;background:#9c7860" loading="lazy" decoding="async"></button><figcaption>粉色花枝・柔和杏色調</figcaption></figure>
   </div>
  </div>
 </section>
@@ -475,7 +483,7 @@ document.querySelectorAll('.cnt').forEach(e=>io3.observe(e));
 const io11=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io11.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rise').forEach(e=>io11.observe(e));
 // ④ hotspots
-const H=[{"x": 20, "y": 55, "t": "商務西裝外套", "d": "依 TPO（時間、身分、場合）挑正式度，見高層或正式客戶時，西裝外套是女性職場基本盤。"}, {"x": 34, "y": 30, "t": "離臉最近的「提案色」", "d": "把適合膚色的顏色放在內搭或絲巾，讓人有精神、也讓對方記得你。"}, {"x": 72, "y": 26, "t": "色票情緒板", "d": "從日本 JPCA 個人色彩分析出發，找出適合自己的色系，再延伸到穿搭與品牌視覺。"}, {"x": 74, "y": 84, "t": "量身與配件", "d": "從服裝版型、配件到整體造型一起規劃，讓外在、角色與內容說同一個故事。"}];const fig=document.getElementById('hotfig'),las=document.getElementById('laser'),nav=document.getElementById('hotnav');
+const H=[{"x": 20, "y": 55, "t": "商務西裝外套", "d": "依 TPO（時間、身分、場合）挑正式度，見高層或正式客戶時，西裝外套是女性職場基本盤。"}, {"x": 34, "y": 30, "t": "內搭襯衫的「提案色」", "d": "外套之內的襯衫或絲巾最靠近臉，把適合膚色的顏色放在這一層，整個人看起來更有精神，也讓對方記得你。"}, {"x": 72, "y": 26, "t": "色票情緒板", "d": "從日本 JPCA 個人色彩分析出發，找出適合自己的色系，再延伸到穿搭與品牌視覺。"}, {"x": 74, "y": 84, "t": "量身與配件", "d": "從服裝版型、配件到整體造型一起規劃，讓外在、角色與內容說同一個故事。"}];const fig=document.getElementById('hotfig'),las=document.getElementById('laser'),nav=document.getElementById('hotnav');
 H.forEach((h,i)=>{const b=document.createElement('button');b.type='button';b.textContent=(i+1)+' '+h.t;b.onclick=()=>sel(i);nav.appendChild(b)});
 function sel(i){const h=H[i];document.getElementById('hn').textContent='亮點 '+(i+1);document.getElementById('ht').textContent=h.t;document.getElementById('hd').textContent=h.d;
  fig.querySelectorAll('.hot').forEach((b,j)=>b.classList.toggle('on',j===i));nav.querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j===i));
@@ -484,7 +492,7 @@ function sel(i){const h=H[i];document.getElementById('hn').textContent='亮點 '
  las.style.transform='scaleX(0)';requestAnimationFrame(()=>requestAnimationFrame(()=>las.style.transform='scaleX(1)'))}
 fig.querySelectorAll('.hot').forEach(b=>b.onclick=()=>sel(+b.dataset.i));sel(0);
 // ⑩ marquee
-const mq=document.getElementById('mq');new IntersectionObserver(es=>es.forEach(e=>mq.classList.toggle('run',e.isIntersecting&&!RM))).observe(mq);
+
 // ⑯ filters with hash + auto tags
 const groups=[...document.querySelectorAll('.filters')];
 function apply(key,tag){const g=document.querySelector(`.filters[data-key="${key}"]`);const box=document.getElementById(g.dataset.for);
@@ -503,7 +511,7 @@ addEventListener('hashchange',fromHash);fromHash();
 document.querySelectorAll('.pw img').forEach(im=>{if(im.complete)im.classList.add('ld');else{im.onload=()=>im.classList.add('ld');im.onerror=()=>im.classList.add('ld')}});
 setTimeout(()=>document.querySelectorAll('.pw img').forEach(im=>im.classList.add('ld')),2500);
 // lightbox
-const L=[{"s": "images/P-01.webp", "c": "林佳伶 Lavi"}, {"s": "images/P-02.webp", "c": "LAVision 課程教學現場"}, {"s": "images/P-03.webp", "c": "個人色彩分析工具"}, {"s": "images/P-04.webp", "c": "雜誌風宣傳照成品"}, {"s": "images/P-05.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-06.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-07.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-08.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-09.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-10.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-11.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-12.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-13.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-14.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-15.webp", "c": "荷緻形象・商務形象照作品"}, {"s": "images/P-16.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-17.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-18.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-19.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-20.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-21.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-22.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-23.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-24.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-25.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-26.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-27.webp", "c": "林佳伶 Lavi"}, {"s": "images/P-28.webp", "c": "荷緻形象・女性形象照作品"}, {"s": "images/P-29.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-30.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-31.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-32.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-33.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-34.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-35.webp", "c": "荷緻形象・藝術與舞台造型作品"}, {"s": "images/P-36.webp", "c": "荷緻形象・藝術與舞台造型作品"}];const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0;
+const L=[{"s": "images/P-01.webp", "c": "林佳伶 Lavi・格紋外套形象照"}, {"s": "images/P-02.webp", "c": "LAVision 課程教學現場"}, {"s": "images/P-03.webp", "c": "個人色彩分析工具與色票"}, {"s": "images/P-05.webp", "c": "紅色背景・深藍襯衫的自信站姿"}, {"s": "images/P-07.webp", "c": "暗調光影・手持名片的主管形象"}, {"s": "images/P-09.webp", "c": "淺灰西裝搭米白圍巾"}, {"s": "images/P-10.webp", "c": "紫藍光影・深藍西裝坐姿"}, {"s": "images/P-11.webp", "c": "灰色背景・整理領帶的經典商務照"}, {"s": "images/P-13.webp", "c": "千鳥格外套・高腳椅坐姿"}, {"s": "images/P-14.webp", "c": "淺藍西裝外套・自然光工作室"}, {"s": "images/P-16.webp", "c": "白襯衫・灰色背景的親切笑容"}, {"s": "images/P-17.webp", "c": "城市建築前・海軍藍外套與皮革包"}, {"s": "images/P-18.webp", "c": "黑金印花洋裝・沉穩知性"}, {"s": "images/P-19.webp", "c": "圓框眼鏡・書卷氣的閱讀形象"}, {"s": "images/P-20.webp", "c": "黃色花束・浪漫白紗"}, {"s": "images/P-21.webp", "c": "亮黃背心・明快的白色系穿搭"}, {"s": "images/P-22.webp", "c": "花卉印花・白色長版外套"}, {"s": "images/P-23.webp", "c": "藍綠荷葉領・桌前的專業形象"}, {"s": "images/P-24.webp", "c": "咖啡館場景・薄荷綠上衣"}, {"s": "images/P-25.webp", "c": "綠牆外景・酒紅上衣"}, {"s": "images/P-26.webp", "c": "港邊夕照・薄荷綠襯衫"}, {"s": "images/P-28.webp", "c": "杏色背景・白西裝配酒紅內搭"}, {"s": "images/P-29.webp", "c": "黑色蕾絲・舞台感彩妝"}, {"s": "images/P-30.webp", "c": "深藍光影・紅色側光的時尚造型"}, {"s": "images/P-31.webp", "c": "黑色禮服・低盤髮造型"}, {"s": "images/P-32.webp", "c": "白色蕾絲禮服・珍珠項鍊"}, {"s": "images/P-33.webp", "c": "螢光綠外套・綠色背景的街頭感"}, {"s": "images/P-34.webp", "c": "紅酒杯・黑色手套的派對造型"}, {"s": "images/P-35.webp", "c": "酒紅絲絨・紅色背景"}, {"s": "images/P-36.webp", "c": "粉色花枝・柔和杏色調"}];const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0;
 function vis(){return [...document.querySelectorAll('.pw:not(.hide) .pw-btn')].map(b=>+b.dataset.i)}
 function show(i){cur=i;li.src=L[i].s;li.alt=L[i].c;lp.textContent=L[i].c;lb.classList.add('open')}
 function step(d){const v=vis();const k=v.indexOf(cur);show(v[(k+d+v.length)%v.length])}
